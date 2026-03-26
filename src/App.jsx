@@ -436,10 +436,10 @@ export default function App() {
                 </p>
               </div>
               <a 
-                href="https://www.linkedin.com/in/karan-chandra-dey-mba-mca-23392b1b9" 
+                href="https://www.linkedin.com/in/karan-chandra-dey-23392b1b9" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="inline-block text-xl text-black font-bold brutalist-border p-4 w-max uppercase brutalist-shadow bg-white hover:bg-black hover:text-white cursor-pointer select-none no-underline transition-colors duration-300"
+                className="inline-block text-xl text-black font-bold brutalist-border p-4 w-max uppercase brutalist-shadow bg-white hover:bg-black hover:text-white cursor-pointer select-none no-underline transition-colors duration-300 relative z-50"
               >
                 Karan Chandra Dey
               </a>
